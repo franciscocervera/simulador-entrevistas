@@ -1,0 +1,21 @@
+# Configuración y credenciales locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencias y archivos generados
+/vendor/
+/node_modules/
+*.log
+*.pdf
+/coverage/
+/__pycache__/
+/tests/__pycache__/
+
+# Editores y sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

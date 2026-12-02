@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "(^\.|\.(?:key|pem|log)$)">
+    Require all denied
+</FilesMatch>
